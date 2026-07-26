@@ -24,9 +24,9 @@ Este proyecto fue desarrollado durante la **Hackatón Colsubsidio X30**, con el 
 
 # 👥 Equipo – StockXperts
 
-- 👨‍💻 **Luis Guillermo Nieto Patiño** – Desarrollo Full Stack, Arquitectura e Integración de IA
+- 👨‍💻 **Luis Guillermo Nieto Patiño** – Diseño funcional y experiencia de usuario
 - 👩‍💻 **Diana Carolina Argüello Casallas** – Análisis de requerimientos y documentación
-- 👩‍💻 **Valentina Burbano Salazar** – Diseño funcional y experiencia de usuario
+- 👩‍💻 **Valentina Burbano Salazar** – Desarrollo Full Stack, Arquitectura e Integración de IA 
 - 👩‍💻 **Luz Stephanie Puentes Morantes** – Validación funcional y apoyo al desarrollo
 
 ---
