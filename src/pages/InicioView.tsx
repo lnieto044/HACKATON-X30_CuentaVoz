@@ -49,106 +49,20 @@ export const InicioView: React.FC<InicioViewProps> = ({
   ];
 
   return (
-  <div className="space-y-8">
-
-    {/* Hero Principal */}
-    <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-slate-900 via-indigo-900 to-indigo-700 text-white shadow-2xl">
-
-      {/* Efectos de fondo */}
-      <div className="absolute -top-24 -right-24 w-80 h-80 bg-indigo-400/10 rounded-full blur-3xl"></div>
-      <div className="absolute -bottom-24 -left-24 w-80 h-80 bg-cyan-400/10 rounded-full blur-3xl"></div>
-
-      <div className="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 p-8 lg:p-10">
-
-        {/* Información */}
-        <div className="flex-1">
-
-          <span className="inline-flex items-center rounded-full bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-indigo-100 backdrop-blur">
-            {today}
-          </span>
-
-          <h1 className="mt-5 text-4xl lg:text-5xl font-black tracking-tight leading-tight">
-            {greeting},
-            <br />
-            {currentUser.name.split(" ")[0]}
-          </h1>
-
-          <p className="mt-5 max-w-2xl text-lg text-slate-200 leading-relaxed">
-            {currentUser.role === "administrador"
-              ? "Administra todas las bodegas, auditorías y procesos inteligentes desde un solo lugar."
-              : "Tus bodegas están listas para iniciar un nuevo conteo con asistencia de Inteligencia Artificial."}
-          </p>
-
-          <div className="flex flex-wrap gap-4 mt-8">
-
-            <button
-              onClick={() => onNavigate("ejecucion")}
-              className="rounded-xl bg-white text-slate-900 px-6 py-3 font-semibold shadow-lg hover:scale-105 transition"
-            >
-              🎤 Iniciar Conteo
-            </button>
-
-            <button
-              onClick={() => onNavigate("dashboard")}
-              className="rounded-xl border border-white/20 bg-white/10 backdrop-blur px-6 py-3 font-semibold hover:bg-white/20 transition"
-            >
-              📊 Dashboard
-            </button>
-
-          </div>
-
-        </div>
-
-        {/* Panel derecho */}
-        <div className="w-full lg:w-96 rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20 p-6">
-
-          <div className="flex items-center justify-between">
-
-            <h3 className="font-bold text-lg">
-              Estado del Sistema
-            </h3>
-
-            <div className="flex items-center gap-2 text-emerald-300">
-
-              <div className="w-3 h-3 rounded-full bg-emerald-400 animate-pulse"></div>
-
-              <span className="text-sm font-semibold">
-                Operativo
-              </span>
-
-            </div>
-
-          </div>
-
-          <div className="space-y-4 mt-6">
-
-            <div className="flex justify-between">
-              <span className="text-slate-300">Gemini AI</span>
-              <span className="text-emerald-300 font-semibold">Activo</span>
-            </div>
-
-            <div className="flex justify-between">
-              <span className="text-slate-300">Firebase</span>
-              <span className="text-emerald-300 font-semibold">Conectado</span>
-            </div>
-
-            <div className="flex justify-between">
-              <span className="text-slate-300">ERP</span>
-              <span className="text-emerald-300 font-semibold">Sincronizado</span>
-            </div>
-
-            <div className="flex justify-between">
-              <span className="text-slate-300">Reconocimiento por Voz</span>
-              <span className="text-emerald-300 font-semibold">Disponible</span>
-            </div>
-
-          </div>
-
-        </div>
-
+    <div className="space-y-6">
+      {/* Saludo y fecha */}
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-slate-900 via-indigo-900 to-indigo-700 text-white shadow-xl p-8 lg:p-10">
+        <div className="absolute -top-20 -right-20 w-72 h-72 bg-white/10 rounded-full blur-3xl"></div>
+        <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-cyan-400/10 rounded-full blur-3xl"></div>
+        <p className="text-indigo-200 text-xs font-bold uppercase tracking-wider">{today}</p>
+        <h1 className="text-4xl lg:text-5xl font-black tracking-tight mt-2">
+          {greeting}, {currentUser.name.split(' ')[0]}</h1>
+        <p className="text-indigo-100 text-sm mt-1">
+          {currentUser.role === 'administrador' 
+            ? 'Tienes el control de todas las bodegas y auditorías del sistema.'
+            : 'Tus bodegas asignadas están listas para conteo.'}
+        </p>
       </div>
-
-    </div>
 
       {/* 4 KPIs personales */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
