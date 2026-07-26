@@ -72,7 +72,6 @@ npm run dev
 
 # 🌐 Demo
 
-> Agrega aquí el enlace de Render
 
 ```
 https://hackaton-x30-cuentavoz.onrender.com/
@@ -81,8 +80,6 @@ https://hackaton-x30-cuentavoz.onrender.com/
 ---
 
 # 🎥 Video demostrativo
-
-> Agrega aquí el enlace de YouTube
 
 ```
 https://youtu.be/XXXXXXXX
