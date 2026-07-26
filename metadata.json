@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SMARTCOUNT AI",
+  "description": "Sistema profesional para la toma física de inventarios con control de bodegas, productos, conteos e informes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

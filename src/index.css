@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  /* CuentaVoz Brand Colors */
+  --color-brand-900: #10294C;
+  --color-brand-800: #1B3A6B;
+  --color-brand-700: #2A4F8A;
+  --color-brand-600: #3A65A5;
+  --color-brand-500: #4A7BC0;
+  --color-brand-100: #E9EEF6;
+  --color-brand-50: #F4F7FB;
+  --color-gold-600: #C4861F;
+  --color-gold-500: #E8A33D;
+  --color-gold-400: #F0B95C;
+  --color-gold-100: #FBEFDA;
+  --color-gold-50: #FDF8F0;
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(241, 245, 249, 0.8);
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(27, 58, 107, 0.3);
+    border-radius: 9999px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(27, 58, 107, 0.6);
+  }
+}
+
+body {
+  background-color: #ffffff;
+  color: #1B3A6B;
+  font-family: "Calibri", "Carlito", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
