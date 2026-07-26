@@ -51,9 +51,12 @@ export const InicioView: React.FC<InicioViewProps> = ({
   return (
     <div className="space-y-6">
       {/* Saludo y fecha */}
-      <div className="p-6 rounded-2xl bg-gradient-to-r from-indigo-600 via-indigo-700 to-indigo-800 text-white shadow-lg">
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-slate-900 via-indigo-900 to-indigo-700 text-white shadow-xl p-8 lg:p-10">
+        <div className="absolute -top-20 -right-20 w-72 h-72 bg-white/10 rounded-full blur-3xl"></div>
+        <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-cyan-400/10 rounded-full blur-3xl"></div>
         <p className="text-indigo-200 text-xs font-bold uppercase tracking-wider">{today}</p>
-        <h1 className="text-2xl font-black mt-1">{greeting}, {currentUser.name.split(' ')[0]}</h1>
+        <h1 className="text-4xl lg:text-5xl font-black tracking-tight mt-2">
+          {greeting}, {currentUser.name.split(' ')[0]}</h1>
         <p className="text-indigo-100 text-sm mt-1">
           {currentUser.role === 'administrador' 
             ? 'Tienes el control de todas las bodegas y auditorías del sistema.'
