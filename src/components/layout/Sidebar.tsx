@@ -102,24 +102,22 @@ export const Sidebar: React.FC<SidebarProps> = ({
     >
       {/* Brand Header */}
       <div className="h-16 flex items-center justify-between px-5 border-b border-white/10 bg-[#10294C]">
-        <div className="flex items-center gap-3 overflow-hidden">
-          <div className="w-8 h-8 bg-[#E8A33D] rounded-lg flex items-center justify-center shrink-0 shadow-md">
-            <div className="w-4 h-4 bg-white rounded-sm rotate-45 flex items-center justify-center">
-              <div className="w-1.5 h-1.5 bg-[#1B3A6B] rounded-full" />
-            </div>
-          </div>
-
-          {!collapsed && (
-            <div className="flex items-center gap-1.5 min-w-0">
-              <span className="text-white font-bold tracking-tight text-lg truncate">
-                CUENTAVOZ
-              </span>
-              <span className="text-[10px] font-extrabold uppercase px-1.5 py-0.5 rounded bg-[#E8A33D]/20 text-[#E8A33D] border border-[#E8A33D]/30 tracking-wider">
-                AI
-              </span>
-            </div>
-          )}
-        </div>
+        
+        <div className="flex items-center justify-center flex-1 overflow-hidden">
+  {!collapsed ? (
+    <img
+      src="https://res.cloudinary.com/dbussh6oa/image/upload/v1785038202/logo_CuentaVoz_oj2trl.jpg"
+      alt="CuentaVoz"
+      className="h-10 w-auto object-contain"
+    />
+  ) : (
+    <img
+      src="https://TU-URL-DEL-LOGO/logo-icono.png"
+      alt="CuentaVoz"
+      className="w-10 h-10 object-contain"
+    />
+  )}
+</div>
 
         {/* Toggle Button */}
         <button
