@@ -51,7 +51,7 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, currentUser, onLogout
   const { title, subtitle } = getTabTitles(activeTab);
 
   return (
-    <header className="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-8 z-20 shrink-0">
+    <header className="h-20 bg-white border-b border-slate-200 flex items-center justify-between px-8 shadow-sm sticky top-0 z-30">
       {/* Title & Subtitle */}
       <div className="flex flex-col">
         <h2 className="text-lg font-bold text-slate-800 leading-tight">{title}</h2>
