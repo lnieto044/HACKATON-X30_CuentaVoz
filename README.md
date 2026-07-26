@@ -1,20 +1,97 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
+# 🎙️ CuentaVoz AI
+
+### Plataforma Inteligente para la Captura de Inventarios por Voz
+
+**Desarrollado por el equipo StockXperts** 🚀
+
+<img width="1200" alt="CuentaVoz AI Banner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+# 📌 Descripción
 
-View your app in AI Studio: https://ai.studio/apps/fd8810de-9a44-4b25-90c6-8759a7e2ca0a
+CuentaVoz AI es una plataforma web que transforma la toma de inventarios físicos mediante Inteligencia Artificial y reconocimiento de voz.
 
-## Run Locally
+La solución permite registrar productos hablando de forma natural, reduciendo tiempos operativos, errores de digitación y diferencias de inventario. Además, integra la gestión de bodegas, productos, conteos, auditorías, aprobaciones y reportes inteligentes en una única plataforma.
 
-**Prerequisites:**  Node.js
+Este proyecto fue desarrollado durante la **Hackatón Colsubsidio X30**, con el objetivo de impulsar la transformación digital de los procesos logísticos mediante el uso de Inteligencia Artificial.
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+# 👥 Equipo – StockXperts
+
+- 👨‍💻 **Luis Guillermo Nieto Patiño** – Desarrollo Full Stack, Arquitectura e Integración de IA
+- 👩‍💻 **Diana Carolina Argüello Casallas** – Análisis de requerimientos y documentación
+- 👩‍💻 **Valentina Burbano Salazar** – Diseño funcional y experiencia de usuario
+- 👩‍💻 **Luz Puentes** – Validación funcional y apoyo al desarrollo
+
+---
+
+# 🚀 Tecnologías utilizadas
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Firebase
+- Google Gemini AI
+
+---
+
+# ▶️ Ejecutar el proyecto localmente
+
+## Prerrequisitos
+
+- Node.js 20 o superior
+
+## Instalación
+
+```bash
+npm install
+```
+
+## Configurar variables de entorno
+
+Crear un archivo `.env.local` con la siguiente variable:
+
+```env
+GEMINI_API_KEY=TU_API_KEY
+```
+
+## Ejecutar
+
+```bash
+npm run dev
+```
+
+---
+
+# 🌐 Demo
+
+> Agrega aquí el enlace de Render
+
+```
+https://hackaton-x30-cuentavoz.onrender.com/
+```
+
+---
+
+# 🎥 Video demostrativo
+
+> Agrega aquí el enlace de YouTube
+
+```
+https://youtu.be/XXXXXXXX
+```
+
+---
+
+# 📂 Repositorio
+
+Proyecto desarrollado para la **Hackatón Colsubsidio X30**.
+
+© 2026 – **Equipo StockXperts**
