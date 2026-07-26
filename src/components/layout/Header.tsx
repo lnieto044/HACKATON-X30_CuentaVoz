@@ -55,7 +55,7 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, currentUser, onLogout
       {/* Title & Subtitle */}
       <div className="flex flex-col">
         <h2 className="text-lg font-bold text-slate-800 leading-tight">{title}</h2>
-        <p className="text-xs text-slate-500">{subtitle}</p>
+        
       </div>
 
       {/* Actions & Search */}
