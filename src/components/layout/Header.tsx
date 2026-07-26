@@ -28,21 +28,21 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, currentUser, onLogout
       case 'dashboard':
         return { title: 'Panel de Control', subtitle: 'Resumen ejecutivo y métricas de la operación' };
       case 'bodegas':
-        return { title: 'Gestión de Bodegas', subtitle: 'Estado en vivo de las instalaciones y capacidades' };
+        return { title: 'Gestión de Bodegas', subtitle: 'Estado en vivo de las instalaciones' };
       case 'productos':
-        return { title: 'Catálogo de Productos', subtitle: 'Maestro de SKUs, existencias teóricas y precios' };
+        return { title: 'Catálogo de Productos', subtitle: 'Maestro de SKUs, existencias teóricas' };
       case 'inventarios':
-        return { title: 'Conteo e Inventarios', subtitle: 'Tomas físicas, auditorías y avance en tiempo real' };
+        return { title: 'Conteo e Inventarios', subtitle: 'Tomas físicas y avance en tiempo real' };
       case 'reportes':
-        return { title: 'Reportes y Consolidado', subtitle: 'Archivos oficiales, consolidado ERP y analítica IA' };
+        return { title: 'Reportes y Consolidado', subtitle: 'Archivos oficiales y analítica IA' };
       case 'ejecucion':
-        return { title: 'Conteo por Voz • CuentaVoz', subtitle: 'Tu voz cuenta — asistencia IA en tiempo real' };
+        return { title: 'Conteo por Voz • CuentaVoz', subtitle: 'Asistencia IA en tiempo real' };
       case 'configuracion':
-        return { title: 'Configuración del Sistema', subtitle: 'Firebase, catálogo ERP, Agente IA y diagnósticos' };
+        return { title: 'Configuración del Sistema', subtitle: 'Agente IA y diagnósticos' };
       case 'perfil':
-        return { title: 'Mi Perfil', subtitle: 'Datos personales, seguridad y preferencias de voz' };
+        return { title: 'Mi Perfil', subtitle: 'Datos personales, y seguridad' };
       case 'aprobaciones':
-        return { title: 'Aprobaciones Pendientes', subtitle: 'Productos y bodegas creadas en campo por aprobar' };
+        return { title: 'Aprobaciones Pendientes', subtitle: 'Productos y bodegas por aprobar' };
       default:
         return { title: 'CuentaVoz', subtitle: 'Tu voz cuenta' };
     }
@@ -55,7 +55,7 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, currentUser, onLogout
       {/* Title & Subtitle */}
       <div className="flex flex-col">
         <h2 className="text-lg font-bold text-slate-800 leading-tight">{title}</h2>
-        <p className="text-sm text-slate-500 mt-1">{subtitle}</p>
+        <p className="text-xs text-slate-500">{subtitle}</p>
       </div>
 
       {/* Actions & Search */}
