@@ -26,19 +26,19 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, currentUser, onLogout
       case 'inicio':
         return { title: 'Inicio', subtitle: 'Resumen del día, accesos rápidos y actividad reciente' };
       case 'dashboard':
-        return { title: 'Panel de Control', subtitle: 'Resumen ejecutivo y métricas de la operación' };
+        return { title: 'Panel de Control' };
       case 'bodegas':
-        return { title: 'Gestión de Bodegas', subtitle: 'Estado en vivo de las instalaciones' };
+        return { title: 'Gestión de Bodegas' };
       case 'productos':
-        return { title: 'Catálogo de Productos', subtitle: 'Maestro de SKUs, existencias teóricas' };
+        return { title: 'Catálogo de Productos'};
       case 'inventarios':
-        return { title: 'Conteo e Inventarios', subtitle: 'Tomas físicas y avance en tiempo real' };
+        return { title: 'Conteo e Inventarios'};
       case 'reportes':
-        return { title: 'Reportes y Consolidado', subtitle: 'Archivos oficiales y analítica IA' };
+        return { title: 'Reportes y Consolidado'};
       case 'ejecucion':
-        return { title: 'Conteo por Voz • CuentaVoz', subtitle: 'Asistencia IA en tiempo real' };
+        return { title: 'Conteo por Voz • CuentaVoz'};
       case 'configuracion':
-        return { title: 'Configuración del Sistema', subtitle: 'Agente IA y diagnósticos' };
+        return { title: 'Configuración del Sistema'};
       case 'perfil':
         return { title: 'Mi Perfil', subtitle: 'Datos personales, y seguridad' };
       case 'aprobaciones':
@@ -55,7 +55,7 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, currentUser, onLogout
       {/* Title & Subtitle */}
       <div className="flex flex-col">
         <h2 className="text-lg font-bold text-slate-800 leading-tight">{title}</h2>
-        <p className="text-xs text-slate-500">{subtitle}</p>
+  
       </div>
 
       {/* Actions & Search */}
