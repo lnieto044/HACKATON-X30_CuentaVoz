@@ -103,50 +103,24 @@ export const Sidebar: React.FC<SidebarProps> = ({
       {/* Brand Header */}
       <div className="h-16 flex items-center justify-between px-5 border-b border-white/10 bg-[#10294C]">
         
-        {/* Brand Header */}
-<div className="h-16 flex items-center justify-between px-5 border-b border-white/10 bg-[#10294C]">
+        <div className="flex items-center gap-3 overflow-hidden">
+          <div className="w-8 h-8 bg-[#E8A33D] rounded-lg flex items-center justify-center shrink-0 shadow-md">
+            <div className="w-4 h-4 bg-white rounded-sm rotate-45 flex items-center justify-center">
+              <div className="w-1.5 h-1.5 bg-[#1B3A6B] rounded-full" />
+            </div>
+          </div>
 
-  {/* Logo + Nombre */}
-  <div className="flex items-center gap-3 flex-1 overflow-hidden">
-
-    {/* Logo */}
-    <img
-      src="https://res.cloudinary.com/dbussh6oa/image/upload/v1785038458/logo_CuentaVoz-removebg-preview_phhiea.png"
-      alt="CuentaVoz"
-      className="w-10 h-10 rounded-lg object-contain shrink-0"
-    />
-
-    {/* Texto */}
-    {!collapsed && (
-      <div className="flex items-center gap-2 min-w-0">
-
-        <span className="text-white font-black tracking-tight text-2xl truncate">
-          CUENTAVOZ
-        </span>
-
-        <span className="text-[10px] font-black uppercase px-2 py-1 rounded-md bg-[#E8A33D] text-[#10294C] tracking-wider">
-          AI
-        </span>
-
-      </div>
-    )}
-
-  </div>
-
-  {/* Toggle */}
-  <button
-    onClick={() => setCollapsed(!collapsed)}
-    className="p-2 rounded-lg bg-white/10 text-white/70 hover:text-white hover:bg-white/20 transition-colors"
-    title={collapsed ? "Expandir menú" : "Colapsar menú"}
-  >
-    {collapsed ? (
-      <ChevronRight className="w-5 h-5" />
-    ) : (
-      <ChevronLeft className="w-5 h-5" />
-    )}
-  </button>
-
-</div>
+          {!collapsed && (
+            <div className="flex items-center gap-1.5 min-w-0">
+              <span className="text-white font-bold tracking-tight text-lg truncate">
+                CUENTAVOZ
+              </span>
+              <span className="text-[10px] font-extrabold uppercase px-1.5 py-0.5 rounded bg-[#E8A33D]/20 text-[#E8A33D] border border-[#E8A33D]/30 tracking-wider">
+                AI
+              </span>
+            </div>
+          )}
+        </div>
 
         {/* Toggle Button */}
         <button
