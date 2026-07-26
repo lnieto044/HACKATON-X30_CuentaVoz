@@ -47,123 +47,87 @@ export const ProductosView: React.FC<ProductosViewProps> = ({ products }) => {
 
   return (
     <div className="space-y-6">
-      {/* Top Stats Banner */}
-<div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+      {/* Top Summary Banner Stats */}
+<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
-  {/* Card */}
-  <div className="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition-all duration-300 p-6">
-
-    <div className="flex items-start gap-4">
-
-      <div className="w-16 h-16 rounded-2xl bg-indigo-50 flex items-center justify-center shrink-0">
-        <Package className="w-8 h-8 text-indigo-600" />
-      </div>
-
-      <div className="flex-1 min-w-0">
-
-        <p className="text-xs font-bold uppercase tracking-wider text-slate-400">
-          Catálogo SKUs
-        </p>
-
-        <h2 className="mt-2 text-4xl font-black text-slate-900 leading-none">
-          {totalSkus.toLocaleString('es-CL')}
-        </h2>
-
-        <p className="mt-2 text-sm text-slate-500">
-          SKUs registrados
-        </p>
-
-      </div>
-
+  <div className="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-4">
+    <div className="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+      <Package className="w-6 h-6" />
     </div>
 
+    <div>
+      <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">
+        Catálogo SKUs
+      </p>
+
+      <p className="text-2xl font-black text-slate-800">
+        {totalSkus.toLocaleString()}
+      </p>
+
+      <p className="text-xs text-slate-500 mt-1">
+        Productos registrados
+      </p>
+    </div>
   </div>
 
-  {/* Diferencias */}
-  <div className="bg-white rounded-2xl border-l-4 border-rose-500 shadow-sm hover:shadow-lg transition-all duration-300 p-6">
-
-    <div className="flex items-start gap-4">
-
-      <div className="w-16 h-16 rounded-2xl bg-rose-50 flex items-center justify-center shrink-0">
-        <AlertTriangle className="w-8 h-8 text-rose-600" />
-      </div>
-
-      <div className="flex-1 min-w-0">
-
-        <p className="text-xs font-bold uppercase tracking-wider text-slate-400">
-          SKUs con diferencias
-        </p>
-
-        <h2 className="mt-2 text-4xl font-black text-slate-900 leading-none">
-          {discrepancySkus}
-        </h2>
-
-        <p className="mt-2 text-sm text-rose-600 font-medium">
-          Inconsistencias detectadas
-        </p>
-
-      </div>
-
+  <div className="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-4 border-l-4 border-l-rose-500">
+    <div className="w-12 h-12 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center shrink-0">
+      <AlertTriangle className="w-6 h-6" />
     </div>
 
+    <div>
+      <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">
+        SKUs con Diferencias
+      </p>
+
+      <p className="text-2xl font-black text-slate-800">
+        {discrepancySkus}
+      </p>
+
+      <p className="text-xs text-rose-600 mt-1">
+        Inconsistencias
+      </p>
+    </div>
   </div>
 
-  {/* Categorías */}
-  <div className="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition-all duration-300 p-6">
-
-    <div className="flex items-start gap-4">
-
-      <div className="w-16 h-16 rounded-2xl bg-indigo-50 flex items-center justify-center shrink-0">
-        <Tag className="w-8 h-8 text-indigo-600" />
-      </div>
-
-      <div className="flex-1 min-w-0">
-
-        <p className="text-xs font-bold uppercase tracking-wider text-slate-400">
-          Familias activas
-        </p>
-
-        <h2 className="mt-2 text-4xl font-black text-slate-900 leading-none">
-          {uniqueCategories.length}
-        </h2>
-
-        <p className="mt-2 text-sm text-slate-500">
-          Categorías
-        </p>
-
-      </div>
-
+  <div className="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-4">
+    <div className="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+      <Tag className="w-6 h-6" />
     </div>
 
+    <div>
+      <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">
+        Familias Activas
+      </p>
+
+      <p className="text-2xl font-black text-slate-800">
+        {uniqueCategories.length}
+      </p>
+
+      <p className="text-xs text-slate-500 mt-1">
+        Categorías
+      </p>
+    </div>
   </div>
 
-  {/* Valorización */}
-  <div className="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition-all duration-300 p-6">
-
-    <div className="flex items-start gap-4">
-
-      <div className="w-16 h-16 rounded-2xl bg-emerald-50 flex items-center justify-center shrink-0">
-        <DollarSign className="w-8 h-8 text-emerald-600" />
-      </div>
-
-      <div className="flex-1 min-w-0">
-
-        <p className="text-xs font-bold uppercase tracking-wider text-slate-400">
-          Valorización teórica
-        </p>
-
-        <h2 className="mt-2 text-4xl font-black text-slate-900 leading-none">
-          ${(totalValuation / 1000000).toFixed(1)}M
-        </h2>
-
-        <p className="mt-2 text-sm text-slate-500">
-          CLP
-        </p>
-
-      </div>
-
+  <div className="bg-white p-5 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-4">
+    <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+      <DollarSign className="w-6 h-6" />
     </div>
 
+    <div>
+      <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">
+        Valorización Teórica
+      </p>
+
+      <p className="text-2xl font-black text-slate-800">
+        ${(totalValuation / 1000000).toFixed(1)}M
+      </p>
+
+      <p className="text-xs text-slate-500 mt-1">
+        CLP
+      </p>
+    </div>
   </div>
 
 </div>
