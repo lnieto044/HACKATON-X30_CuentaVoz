@@ -27,7 +27,7 @@ Este proyecto fue desarrollado durante la **Hackatón Colsubsidio X30**, con el 
 - 👨‍💻 **Luis Guillermo Nieto Patiño** – Desarrollo Full Stack, Arquitectura e Integración de IA
 - 👩‍💻 **Diana Carolina Argüello Casallas** – Análisis de requerimientos y documentación
 - 👩‍💻 **Valentina Burbano Salazar** – Diseño funcional y experiencia de usuario
-- 👩‍💻 **Luz Puentes** – Validación funcional y apoyo al desarrollo
+- 👩‍💻 **Luz Stephanie Puentes Morantes** – Validación funcional y apoyo al desarrollo
 
 ---
 
